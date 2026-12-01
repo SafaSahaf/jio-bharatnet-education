@@ -32,14 +32,13 @@ This paper asks whether access of cheap and fast mobile internet changed the edu
 - The transition-rate effect appears in a single year (2019-20), which is weaker evidence than a sustained effect.
 - A negative effect on Scheduled Tribe enrolment is robust across specifications but unexplained.
 
-## Code
+## Code and files
 
-```
-code/python/   panel construction (pandas): DISE and UDISE+ enrolment panel, school characteristics
-code/stata/    regressions: main DiD, event studies, robustness, heterogeneity
-output/        tables and figures
-dissertation.pdf
-```
+- `dissertation.pdf`: the full dissertation.
+- `01_main_regressions.do`: Stata do-file for the main results (pooled difference-in-differences, event studies, heterogeneity and robustness checks).
+- `regression_log.txt`: Stata log from the main regression run.
+
+Data preparation was done in Python. Those scripts are not included in this repo.
 
 ## Data availability
 
